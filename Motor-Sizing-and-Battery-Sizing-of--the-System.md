@@ -2,10 +2,10 @@ Mass of the components
 
 Motor sizing
    
-   F=Fa+mg(sinQ+UcosQ)
-    where U=0.4
+           F=Fa+mg(sinQ+UcosQ)
+           where U=0.4
 
-   T=FD/2n where n=0.9
+            T=FD/2n where n=0.9
  
  After calculation we need one servo motor of 15 Rpm
 
