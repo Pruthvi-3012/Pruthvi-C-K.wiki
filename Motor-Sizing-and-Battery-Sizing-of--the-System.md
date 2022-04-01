@@ -2,26 +2,26 @@ Mass of the components
 
 Motor sizing
    
-           F=Fa+mg(sinQ+UcosQ)
-           where U=0.4
+      F=Fa+mg(sinQ+UcosQ)
+      where U=0.4
 
-            T=FD/2n where n=0.9
+      T=FD/2n where n=0.9
  
  After calculation we need one servo motor of 15 Rpm
 
-   F=mg
+      F=mg
    
-   T=Fr1.5
+      T=Fr1.5
 
 After calculation we need two Stepper motor of 10 Rpm
 
-   F=uw
+      F=uw
 
-   T=FrFOS
+      T=FrFOS
 
 Stall torque Operating voltage Stall current
 
-1.2 kg-cm 3.72v 650mA
+      1.2 kg-cm 3.72v 650mA
 
  
 Battery Sizing
