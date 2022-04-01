@@ -1,4 +1,5 @@
 Mass of the components 
+
 Motor sizing
    
    F=Fa+mg(sinQ+UcosQ)
