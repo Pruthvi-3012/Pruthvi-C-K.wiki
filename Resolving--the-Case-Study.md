@@ -4,9 +4,11 @@
 
 
 2.What are the possible solutions?
-   *Limit the personal information of the users. 
+   * Limit the personal information of the users. 
    * Provide administrative,physical and technical safegaurds.
    * Provide greater protection against the data breach.
+
+
 
 3.Mention which solutions did you choose?Justify by relating it to NSPE cannons/code of ethics.
 > I'll mention Cannon 1 of NSPE as the solution.
