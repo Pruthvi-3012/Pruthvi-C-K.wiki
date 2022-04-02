@@ -13,4 +13,5 @@
 3.Mention which solutions did you choose?Justify by relating it to NSPE cannons/code of ethics.
 > I'll mention Cannon 1 of NSPE as the solution.
 i.e Engineers shall hold paramount the safety,health and welfare of the public in the performance of the professional duties.
-         >   As Medical identify theft is a greater risk to patients.Specially in providing Telehealth and virtual healthcare facilities.As a Engineer it is our duty to provide them good health care facilities by creating a good doctor-patient management friendly software so that they can get the medical services at reasonable prices.
+        
+ >   As Medical identify theft is a greater risk to patients.Specially in providing Telehealth and virtual healthcare facilities.As a Engineer it is our duty to provide them good health care facilities by creating a good doctor-patient management friendly software so that they can get the medical services at reasonable prices.
