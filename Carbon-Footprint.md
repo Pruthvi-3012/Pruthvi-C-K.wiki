@@ -14,6 +14,6 @@ Way forward for reducing carbon footprint.
 
 7.Use of electronic vehicles.
 
-8.Switch to renewable energy i.e Use solar energy,wind energy etc.
+8.Switch to renewable energy i.e. Use solar energy,wind energy etc.
 
 9.Unplug electrical devices when not in use.
